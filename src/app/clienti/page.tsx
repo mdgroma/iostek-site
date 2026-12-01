@@ -467,7 +467,7 @@ export default function ClientiPage() {
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Portali web per la logistica e le spedizioni internazionali dell&apos;e-commerce.</p>
             </div>
             <div className="rounded-3xl border border-ink/5 bg-paper p-7">
-              <div className="mb-5 flex h-14 items-center font-display text-2xl font-bold tracking-tight text-ink">Don&apos;t Worry</div>
+              <img src="/clienti/dontworry.webp" alt="Don&apos;t Worry Records" className="mb-5 block h-14 w-auto mix-blend-multiply" loading="lazy" />
               <div className="eyebrow text-slate-500">Italia · dal 2024</div>
               <h3 className="mt-1 text-lg font-semibold">Don&apos;t Worry Records</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Nuovo sito dell&apos;etichetta con catalogo musicale, licenze online, radio e podcast, sul nostro server gestito insieme a oltre dieci siti di altre PMI.</p>

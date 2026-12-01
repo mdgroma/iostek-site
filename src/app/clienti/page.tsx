@@ -264,25 +264,10 @@ export default function ClientiPage() {
                 <Tags items={["SwiftUI", "PencilKit", "TrOCR", "LLM locale", "iPad"]} />
               </div>
               <div className="rounded-3xl bg-paper p-5 sm:p-7">
-                <div className="grid grid-cols-2 gap-4">
-                  {[
-                    ["oceani", "oceani"],
-                    ["vulcano", "vulcano"],
-                    ["lavoro", "lavoro"],
-                    ["parola", "parola"],
-                  ].map(([file, word]) => (
-                    <figure key={file} className="overflow-hidden rounded-2xl bg-white ring-1 ring-ink/5">
-                      <div className="flex h-36 items-center justify-center overflow-hidden">
-                        <img src={`/clienti/steno-${file}.webp`} alt={`Il segno stenografico della parola «${word}»`} className="h-full w-auto max-w-none" loading="lazy" />
-                      </div>
-                      <figcaption className="flex items-center justify-between border-t border-ink/5 px-4 py-2.5">
-                        <span className="eyebrow text-slate-400">segno →</span>
-                        <span className="font-display text-base font-semibold">{word}</span>
-                      </figcaption>
-                    </figure>
-                  ))}
+                <div className="overflow-hidden rounded-[1.4rem] border-[6px] border-ink bg-white shadow-[0_20px_50px_rgba(26,24,19,0.18)]">
+                  <img src="/clienti/steno-ipad.webp" alt="L'app Steno su iPad: a sinistra il foglio a righe con i segni stenografici, a destra la trascrizione in italiano" className="w-full" loading="lazy" />
                 </div>
-                <p className="mt-4 text-xs text-slate-500">Segni reali dal dataset di addestramento, con la parola che rappresentano.</p>
+                <p className="mt-4 text-xs text-slate-500">L&apos;app Steno su iPad: a sinistra il foglio con i segni scritti a mano, a destra la trascrizione.</p>
               </div>
             </div>
           </div>

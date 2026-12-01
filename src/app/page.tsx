@@ -45,6 +45,9 @@ export default function HomePage() {
             <span>Fastweb</span><span>BNL</span><span>Acqua Dolomia</span><span>Comet · Sime Vignuda</span>
             <span>Banca Generali</span><span>BancaIMI</span><span>Mobank · UK</span>
           </div>
+          <Link href="/clienti" className="mt-6 inline-flex text-sm font-semibold text-accent-deep underline-offset-4 hover:underline">
+            Vedi clienti e prodotti realizzati →
+          </Link>
         </div>
       </section>
 

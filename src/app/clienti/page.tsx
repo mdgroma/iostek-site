@@ -453,16 +453,21 @@ export default function ClientiPage() {
           {/* ALTRI */}
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             <div className="rounded-3xl border border-ink/5 bg-paper p-7">
+              <a href="https://www.first-class.org.uk/" rel="noopener" className="mb-5 inline-flex h-14 items-center rounded-xl bg-ink px-4">
+                <img src="/clienti/first-class.png" alt="First Class Tailored Solutions" className="h-8 w-auto" loading="lazy" />
+              </a>
               <div className="eyebrow text-slate-500">UK · dal 2021</div>
               <h3 className="mt-1 text-lg font-semibold">First Class Tailored Solutions</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Piattaforma gestionale per una società di tutoring scolastico: anagrafiche, lezioni, presenze, report e ore fatturabili. Manutenzione e servizio gestito su Azure.</p>
             </div>
             <div className="rounded-3xl border border-ink/5 bg-paper p-7">
+              <img src="/clienti/wndirect.png" alt="wnDirect" className="mb-5 block h-14 w-14 rounded-xl" loading="lazy" />
               <div className="eyebrow text-slate-500">UK</div>
               <h3 className="mt-1 text-lg font-semibold">WnDirect</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Portali web per la logistica e le spedizioni internazionali dell&apos;e-commerce.</p>
             </div>
             <div className="rounded-3xl border border-ink/5 bg-paper p-7">
+              <div className="mb-5 flex h-14 items-center font-display text-2xl font-bold tracking-tight text-ink">Don&apos;t Worry</div>
               <div className="eyebrow text-slate-500">Italia · dal 2024</div>
               <h3 className="mt-1 text-lg font-semibold">Don&apos;t Worry Records</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Nuovo sito dell&apos;etichetta con catalogo musicale, licenze online, radio e podcast, sul nostro server gestito insieme a oltre dieci siti di altre PMI.</p>

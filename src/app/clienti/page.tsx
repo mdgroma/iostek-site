@@ -388,7 +388,7 @@ export default function ClientiPage() {
                 <div className="eyebrow text-accent2">Per DSGROUP SpA · 2021 → 2026</div>
                 <h3 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">App iPad enterprise per i grandi gruppi dell&apos;occhialeria e del fashion.</h3>
                 <p className="mt-5 text-lg leading-relaxed text-slate-300">
-                  Come sviluppatore iOS senior nel team di DSGROUP, abbiamo lavorato alle
+                  Come sviluppatore iOS senior nel team di DSGROUP, ho lavorato alle
                   applicazioni che le reti vendita di Kering, Luxottica e Safilo usano su iPad
                   per gestire clienti e ordini, collegate a un backend multicanale e multicliente.
                 </p>

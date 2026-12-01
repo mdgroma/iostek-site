@@ -240,6 +240,52 @@ export default function ClientiPage() {
               </div>
             </article>
           </div>
+
+          {/* STENOGRAFIA · R&S */}
+          <div id="stenografia" className="ring-card mt-16 scroll-mt-24 overflow-hidden rounded-[2rem] border border-ink/5 bg-white">
+            <div className="grid gap-10 px-8 py-12 sm:px-12 lg:grid-cols-[1fr_1.05fr] lg:items-center">
+              <div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="eyebrow text-accent-deep">Ricerca e sviluppo</span>
+                  <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent-deep">Presto su App Store</span>
+                </div>
+                <h3 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Steno e Gregg: la stenografia scritta a mano, letta dall&apos;AI.</h3>
+                <p className="mt-5 text-lg leading-relaxed text-slate-600">
+                  Due app per iPad, una per la stenografia italiana e una per il sistema Gregg
+                  inglese. Si scrive con la Apple Pencil su un foglio a righe, come su un
+                  taccuino, e l&apos;app restituisce il testo in chiaro.
+                </p>
+                <div className="mt-6 space-y-3 text-sm text-slate-600">
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-ink">Un modello addestrato da noi:</strong> un riconoscitore visivo legge ogni segno e un modello linguistico ricostruisce la frase con le regole del sistema stenografico.</span></div>
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-ink">Un dataset costruito a mano:</strong> 3.459 segni ridisegnati uno a uno da uno stenografo a partire da un manuale, più le correzioni fatte nell&apos;app, che tornano al modello.</span></div>
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-ink">Audio collegato ai segni:</strong> la registrazione procede insieme alla scrittura; toccando un segno si riascolta quel momento.</span></div>
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-ink">Dati sul dispositivo:</strong> note e audio restano sull&apos;iPad; al server arrivano solo le immagini dei segni da leggere.</span></div>
+                </div>
+                <Tags items={["SwiftUI", "PencilKit", "TrOCR", "LLM locale", "iPad"]} />
+              </div>
+              <div className="rounded-3xl bg-paper p-5 sm:p-7">
+                <div className="grid grid-cols-2 gap-4">
+                  {[
+                    ["oceani", "oceani"],
+                    ["vulcano", "vulcano"],
+                    ["lavoro", "lavoro"],
+                    ["parola", "parola"],
+                  ].map(([file, word]) => (
+                    <figure key={file} className="overflow-hidden rounded-2xl bg-white ring-1 ring-ink/5">
+                      <div className="flex h-36 items-center justify-center overflow-hidden">
+                        <img src={`/clienti/steno-${file}.webp`} alt={`Il segno stenografico della parola «${word}»`} className="h-full w-auto max-w-none" loading="lazy" />
+                      </div>
+                      <figcaption className="flex items-center justify-between border-t border-ink/5 px-4 py-2.5">
+                        <span className="eyebrow text-slate-400">segno →</span>
+                        <span className="font-display text-base font-semibold">{word}</span>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+                <p className="mt-4 text-xs text-slate-500">Segni reali dal dataset di addestramento, con la parola che rappresentano.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -370,8 +416,9 @@ export default function ClientiPage() {
                   <img src="/clienti/safilo.svg" alt="Safilo" className="h-11 w-auto brightness-0 invert" />
                 </div>
                 <div className="mt-8 space-y-4 text-sm text-slate-300">
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-white">Kering e Safilo:</strong> manutenzione ordinaria delle applicazioni e sviluppo delle nuove funzionalità richieste dal cliente.</span></div>
                   <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-white">Kering:</strong> re-engineering di una grande applicazione iOS ferma da oltre otto anni su librerie deprecate, riportata su una base moderna.</span></div>
-                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-white">Luxottica e Safilo:</strong> applicazioni iPad di self-provisioning e order management per la forza vendita.</span></div>
+                  <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-white">Luxottica:</strong> applicazioni iPad di self-provisioning e order management per la forza vendita.</span></div>
                   <div className="flex items-start gap-3"><Dot /><span><strong className="font-semibold text-white">Migrazione tecnica:</strong> passaggio da UIWebView a WKWebView con un bridge JavaScript nativo.</span></div>
                 </div>
                 <p className="mt-6 text-xs text-slate-400">Applicazioni interne coperte da riservatezza: non pubblichiamo schermate.</p>

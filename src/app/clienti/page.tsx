@@ -399,10 +399,10 @@ export default function ClientiPage() {
               <h3 className="mt-1 text-2xl font-semibold">La banca sul telefono, nel 2009</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">
                 MoBank arrivò su iPhone nel 2009 e la stampa di settore la presentò come il
-                primo servizio bancario e di pagamento solo mobile del Regno Unito. Abbiamo
-                lavorato alla progettazione e allo sviluppo dell&apos;app e dei suoi servizi.
+                primo servizio bancario e di pagamento solo mobile del Regno Unito. Ne abbiamo
+                curato la progettazione e lo sviluppo iOS.
               </p>
-              <Tags items={["Objective-C", ".NET", "Mobile banking"]} />
+              <Tags items={["iOS", "Objective-C", "Mobile banking"]} />
             </article>
 
             <article id="mopowered" className="ring-card scroll-mt-24 rounded-3xl border border-ink/5 bg-white p-8">

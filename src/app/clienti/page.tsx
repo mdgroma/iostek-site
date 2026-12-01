@@ -139,7 +139,7 @@ export default function ClientiPage() {
               <img src="/clienti/bibbia-icon.webp" alt="" className="h-9 w-9 rounded-lg" />
               Società Biblica in Italia
             </span>
-            <span className="font-display text-lg font-semibold text-slate-500">Moretto Giuseppe</span>
+            <img src="/clienti/moretto.webp" alt="Moretto" className="h-7 w-auto opacity-70 grayscale" />
             <span className="font-display text-lg font-semibold text-slate-500">MoBank</span>
             <span className="font-display text-lg font-semibold text-slate-500">MoPowered</span>
           </div>
@@ -322,6 +322,7 @@ export default function ClientiPage() {
           <div id="moretto" className="mt-20 scroll-mt-24">
             <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
               <div>
+                <img src="/clienti/moretto.webp" alt="Moretto" className="mb-5 block h-9 w-auto mix-blend-multiply" loading="lazy" />
                 <div className="eyebrow text-accent-deep">Moretto Giuseppe SRL · Pordenone</div>
                 <h3 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Tre progetti AI per un&apos;impresa di demolizioni e bonifiche.</h3>
               </div>

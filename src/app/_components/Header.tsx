@@ -8,7 +8,7 @@ const NAV = [
   { href: "/servizi", label: "Servizi" },
   { href: "/#ai", label: "AI in azienda" },
   { href: "/#esperienza", label: "Esperienza" },
-  { href: "/#prodotti", label: "Prodotti" },
+  { href: "/clienti", label: "Clienti e prodotti" },
   { href: "/contatti", label: "Contatti" },
 ];
 

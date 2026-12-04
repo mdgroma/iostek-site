@@ -140,8 +140,10 @@ export default function ClientiPage() {
               Società Biblica in Italia
             </span>
             <img src="/clienti/moretto.webp" alt="Moretto" className="h-7 w-auto opacity-70 grayscale" />
-            <span className="font-display text-lg font-semibold text-slate-500">MoBank</span>
-            <span className="font-display text-lg font-semibold text-slate-500">MoPowered</span>
+            <span className="inline-flex h-12 items-center rounded-xl bg-ink px-3 opacity-80 grayscale">
+              <img src="/clienti/mobank.webp" alt="MoBank" className="h-9 w-auto" />
+            </span>
+            <img src="/clienti/mopowered.webp" alt="MoPowered" className="h-8 w-auto opacity-70 grayscale" />
           </div>
         </div>
       </section>
@@ -427,7 +429,12 @@ export default function ClientiPage() {
             </article>
 
             <article id="mobank" className="ring-card scroll-mt-24 rounded-3xl border border-ink/5 bg-white p-8">
-              <div className="flex h-14 items-center font-display text-3xl font-bold tracking-tight text-ink">MoBank<span className="ml-2 text-sm font-medium text-slate-400">UK</span></div>
+              <div className="flex h-16 items-center">
+                <span className="inline-flex h-16 items-center rounded-2xl bg-ink px-4">
+                  <img src="/clienti/mobank.webp" alt="MoBank" className="h-12 w-auto" loading="lazy" />
+                </span>
+                <span className="ml-3 text-sm font-medium text-slate-400">UK</span>
+              </div>
               <div className="eyebrow mt-6 text-accent-deep">Mobile banking</div>
               <h3 className="mt-1 text-2xl font-semibold">La banca sul telefono, nel 2009</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">
@@ -439,7 +446,10 @@ export default function ClientiPage() {
             </article>
 
             <article id="mopowered" className="ring-card scroll-mt-24 rounded-3xl border border-ink/5 bg-white p-8">
-              <div className="flex h-14 items-center font-display text-3xl font-bold tracking-tight text-ink">MoPowered<span className="ml-2 text-sm font-medium text-slate-400">UK</span></div>
+              <div className="flex h-16 items-center">
+                <img src="/clienti/mopowered.webp" alt="MoPowered" className="h-11 w-auto" loading="lazy" />
+                <span className="ml-3 text-sm font-medium text-slate-400">UK</span>
+              </div>
               <div className="eyebrow mt-6 text-accent-deep">Mobile commerce</div>
               <h3 className="mt-1 text-2xl font-semibold">Oltre 100 siti mobile per il retail</h3>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">
